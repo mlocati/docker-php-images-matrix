@@ -1,5 +1,5 @@
 {
-    "last-changes": "2026-11-19T16:59:34+00:00",
+    "last-changes": "2026-12-08T19:57:51+00:00",
     "images": {
         "8.4": {
             "isRC": false,
@@ -36,7 +36,10 @@
                     "phpVersion": "8.4.1"
                 },
                 {
-                    "id": "alpine3.24",
+                    "id": "alpine3.24"
+                },
+                {
+                    "id": "alpine3.25",
                     "default": true
                 }
             ]
@@ -64,7 +67,10 @@
                     "phpVersion": "8.5.0"
                 },
                 {
-                    "id": "alpine3.24",
+                    "id": "alpine3.24"
+                },
+                {
+                    "id": "alpine3.25",
                     "default": true
                 }
             ]
@@ -120,7 +126,10 @@
                     "phpVersion": "8.2.5"
                 },
                 {
-                    "id": "alpine3.24",
+                    "id": "alpine3.24"
+                },
+                {
+                    "id": "alpine3.25",
                     "default": true
                 }
             ]
@@ -168,7 +177,10 @@
                     "phpVersion": "8.3.0"
                 },
                 {
-                    "id": "alpine3.24",
+                    "id": "alpine3.24"
+                },
+                {
+                    "id": "alpine3.25",
                     "default": true
                 }
             ]
@@ -503,11 +515,14 @@
                     "id": "bookworm"
                 },
                 {
-                    "id": "alpine3.24",
-                    "default": true
+                    "id": "alpine3.24"
                 },
                 {
                     "id": "alpine3.23"
+                },
+                {
+                    "id": "alpine3.25",
+                    "default": true
                 }
             ]
         }
